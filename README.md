@@ -1,6 +1,6 @@
 # drawio to Visio: convert .drawio to .vsdx
 
-**New Year's Eve Special: one free copy of each of 632 downloads, the first to claim it gets it: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
+**New Year's Eve Special: one free copy of each download, the first to claim it gets it: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
 
 Pictures of a VS Code extension by Tanglement that is not in the Marketplace yet: right-click a `.drawio` file, choose **Convert to Visio (.vsdx)**.
 
